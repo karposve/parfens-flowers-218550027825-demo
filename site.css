@@ -114,6 +114,11 @@ h2 { color: var(--v-accent); font-size: clamp(30px, 5vw, 48px); text-align: cent
 .foot { background: var(--v-surface); border-top: 1px solid #dcdfe8; padding: 28px 0 40px; color: var(--v-accent); font-size: 15px; }
 .foot .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 .foot p { margin: 0; }
+/* реквизиты владельца и политика (юр-блок, 7 декабря 2026) */
+.foot .legal { flex-basis: 100%; border-top: 1px solid #dcdfe8; padding-top: 20px; color: var(--v-ink-soft); }
+.foot .legal p { margin: 0 0 6px; font-size: 14px; line-height: 1.6; }
+.foot .legal a { color: var(--v-accent); text-underline-offset: 3px; }
+.foot .legal .pol { display: inline-flex; align-items: center; min-height: 48px; }
 .foot-mark { font-family: var(--v-font-display); text-transform: uppercase; letter-spacing: .08em; }
 
 /* нижняя панель связи на телефоне */
